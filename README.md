@@ -5,6 +5,28 @@
 <h3>Player Panel</h3>
 
 <p>The Player Panel allows users to manage their account and characters through a modern and intuitive interface. All features are included in the open-source package, and we provide full guidance to help you set everything up.</p>
+<p>Get full access to <strong>X_PANEL Advanced</strong> now!</p>
+
+<a href="https://ximen.tebex.io/" target="_blank" style="
+    display:inline-block;
+    background-color:#ff4757;
+    color:white;
+    font-weight:bold;
+    padding:12px 24px;
+    text-decoration:none;
+    border-radius:6px;
+    margin-right:10px;
+">BUY NOW</a>
+
+<a href="https://discord.gg/UbTweXkfF6" target="_blank" style="
+    display:inline-block;
+    background-color:#7289da;
+    color:white;
+    font-weight:bold;
+    padding:12px 24px;
+    text-decoration:none;
+    border-radius:6px;
+">JOIN DISCORD</a>
 
 <ul>
 	<li>Dashboard overview</li>
